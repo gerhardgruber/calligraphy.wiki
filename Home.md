@@ -1,1 +1,1 @@
-* [Planned feature list]()
+* [Planned feature list](https://github.com/gerhardgruber/calligraphy/wiki/Planned-feature-list)
