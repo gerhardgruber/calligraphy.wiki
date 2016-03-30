@@ -8,3 +8,4 @@
 * Ordered and unordered lists
 * HTML export
 * HTML import
+* Toolbar widgets also drawn using rapheljs
